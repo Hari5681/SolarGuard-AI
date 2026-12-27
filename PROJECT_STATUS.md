@@ -43,3 +43,6 @@ Three panels and an automatically targeted cleaning robot with return-to-dock/ch
 
 ### Three independent units and central control station
 User confirmed PV monitoring, robot, and smart warehouse with live display, dashboard, panel and robot health, alarms and charging. See [three-unit design](00_Project_Master/THREE_UNIT_CONTROL_STATION.md). Three separate ESP32 nodes recommended; existing OLED remains reported working. Severity-based immediate alarm plus proposed configurable >3 distinct warning-event count; confirm threshold intent. No implementation/hardware verification yet.
+
+### Consolidated design-review recommendation
+User has a display and wants web dashboard first; defer optional TFT. Read [design freeze recommendation](00_Project_Master/DESIGN_FREEZE_RECOMMENDATION.md) for consolidated three-unit scope, literature overlap, optical witness candidate, quality/energy gates, priority exclusions, validation and procurement prerequisites. This is a recommended functional freeze, not final rated hardware or new measured results.

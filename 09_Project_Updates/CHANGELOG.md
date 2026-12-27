@@ -32,3 +32,8 @@
 - User confirmed distinct solar monitoring unit, autonomous cleaning robot and smart warehouse with complete display/dashboard, health, charging and buzzer.
 - Recorded recommended node responsibilities, local telemetry/job IDs, stale-data handling, dashboard views, control modes and severity/deduplicated alarm policy. Multiple-warning default candidate >3 distinct unresolved warnings, pending confirmation; critical alert never waits for a count.
 - No physical or software implementation changes; previous tests preserved. Budget, board/PV ratings, displays and charger remain pending.
+
+## Consolidated design review / functional freeze recommendation
+- User confirmed existing display; use local dashboard first, optional TFT deferred.
+- Reviewed closely overlapping advanced technology and documented explicit keep/defer/remove decisions, three-node functions, independent soiling witness candidate, evidence and safety gates, energy accounting, validation baselines and component prerequisites.
+- No new code, hardware verification or purchasing; ratings, model selection, budget and guide approval pending.

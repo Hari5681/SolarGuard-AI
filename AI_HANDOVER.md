@@ -41,3 +41,6 @@ User confirmed three panels and automatic targeted cleaning/return to charging g
 
 ## Latest design: three-unit control station
 User selected solar monitoring, autonomous robot, and central warehouse/control station with dashboard/display, whole-system health and buzzer for difficult/multiple faults. Read 00_Project_Master/THREE_UNIT_CONTROL_STATION.md. Centralizes telemetry/queue/history, not physical safety; critical alarms immediate, proposed multiple-warning count >3 configurable and not yet confirmed. Keep previous verified pin mapping and evidence. Hardware/design details remain proposed.
+
+## Consolidated design review
+Read 00_Project_Master/DESIGN_FREEZE_RECOMMENDATION.md before procurement or integration. User already has working display; local web dashboard for detailed UI; TFT deferred. Prioritize validated independent soiling evidence plus quality gates, bounded selective cleaning, independent safety, recovery and energy accounting, deduplicated manual reports. Avoid scope creep and unsupported novelty or performance.
