@@ -14,3 +14,4 @@ Reference light,PROPOSED,LDR first; reference PV cell preferred for quantitative
 Load,UNKNOWN,Known DC-rated resistor or suitable load needed,Resistance power dissipation and state
 USB supply,PROPOSED,ESP32 independent stable supply,Board rating
 RC car,REPORTED,User owns RC car; shared reference matches Funskool Veva RC Rock X 9439200; listed 22 x 11.5 x 11.5 cm; actual variant steering motors battery condition and charger unverified,Provide exterior underside and accessible labels; assess reuse before buying chassis motors driver battery charger
+USB webcam,REPORTED,Zebronics Zeb-Crystal Clear 0.3 MP USB webcam user reports owning; fixed camera candidate,Verify actual device and capture resolution field of view glare and dust visibility before upgrade
