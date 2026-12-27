@@ -46,3 +46,6 @@ User confirmed PV monitoring, robot, and smart warehouse with live display, dash
 
 ### Consolidated design-review recommendation
 User has a display and wants web dashboard first; defer optional TFT. Read [design freeze recommendation](00_Project_Master/DESIGN_FREEZE_RECOMMENDATION.md) for consolidated three-unit scope, literature overlap, optical witness candidate, quality/energy gates, priority exclusions, validation and procurement prerequisites. This is a recommended functional freeze, not final rated hardware or new measured results.
+
+### Latest scope revision: numbered panels + camera verification
+User selected camera-based AI as additional evidence before maintenance decisions and rejected a permanently fixed robot. See [multimodal verification](00_Project_Master/MULTIMODAL_CAMERA_VERIFICATION.md). Camera and image model are requested, not built; actual mobile/floatable robot meaning and supported mechanical path need clarification. Earlier fixed rail concept is superseded as a choice, not approved. Auto-clean remains gated if visual evidence unavailable or uncertain.

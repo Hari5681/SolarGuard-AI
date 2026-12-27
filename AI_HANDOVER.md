@@ -44,3 +44,6 @@ User selected solar monitoring, autonomous robot, and central warehouse/control 
 
 ## Consolidated design review
 Read 00_Project_Master/DESIGN_FREEZE_RECOMMENDATION.md before procurement or integration. User already has working display; local web dashboard for detailed UI; TFT deferred. Prioritize validated independent soiling evidence plus quality gates, bounded selective cleaning, independent safety, recovery and energy accounting, deduplicated manual reports. Avoid scope creep and unsupported novelty or performance.
+
+## Latest camera and mobility revision
+Read 00_Project_Master/MULTIMODAL_CAMERA_VERIFICATION.md. User wants numbered panels and AI camera confirmation of sensor-triggered issues before robot action. Fixed rails rejected; robot mobility needs clarification. Recommend one panel-facing camera and laptop local vision initially, preserve independent stop/charge safety, and handle uncertain images via manual inspection. No image or navigation tests performed.

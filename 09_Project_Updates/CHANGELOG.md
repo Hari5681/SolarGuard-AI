@@ -37,3 +37,8 @@
 - User confirmed existing display; use local dashboard first, optional TFT deferred.
 - Reviewed closely overlapping advanced technology and documented explicit keep/defer/remove decisions, three-node functions, independent soiling witness candidate, evidence and safety gates, energy accounting, validation baselines and component prerequisites.
 - No new code, hardware verification or purchasing; ratings, model selection, budget and guide approval pending.
+
+## Multimodal inspection and mobility revision
+- User requested numbered panels and sensor-triggered camera AI verification before maintenance, and rejected a permanently fixed robot (exact mobile/floatable design pending clarification).
+- Added camera placement and per-panel ID/ROI mapping, image quality gates, sensor/vision fusion with unknown/manual escalation, before/after verification, dashboard evidence fields and matched sensor-only/vision-only/fusion experiments. Prior art documents visual and electrical validation already exists.
+- Preserved all prior completed evidence and independent safety veto. No new hardware, image model, mobility or test results.
