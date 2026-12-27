@@ -52,3 +52,6 @@ User selected camera-based AI as additional evidence before maintenance decision
 
 ### Confirmed UI and camera priorities
 Mobile app/dashboard, web operations dashboard and offline physical display are in core; reuse existing OLED. Fixed camera first, robot-mounted camera optional only if time remains. Shared local responsive web installable app proposed to reduce duplicated code. No new implementation or tests yet.
+
+### Consolidated functional scope — 2026-12-27
+Use [final functional scope](00_Project_Master/FINAL_FUNCTIONAL_SCOPE.md) as the current priority register (core, enhancements, exclusions and validation). Three units and fixed-camera-first workflow remain the agreed direction. Wheeled adjacent-aisle robot and single shared responsive UI are recommendations; mobility design, dimensions, budget, ratings, model and numerical thresholds remain open. No new testing or implementation. Next gate: resolve these inputs and safely validate monitoring before building autonomous mechanics.
