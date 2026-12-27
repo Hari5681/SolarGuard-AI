@@ -1,0 +1,61 @@
+{
+  "notice": "SYNTHETIC CONTRACT FIXTURES ONLY — NOT LIVE DATA",
+  "schema_version": "0.1",
+  "examples": [
+    {
+      "schema_version": "0.1",
+      "message_type": "panel.telemetry",
+      "node_id": "SG-PANEL",
+      "boot_id": "fixture-boot-p",
+      "seq": 1,
+      "source_time_utc": null,
+      "time_quality": "unsynced",
+      "source_uptime_ms": 1000,
+      "panel_id": "SG-P01",
+      "quality": "unknown",
+      "reason_codes": [
+        "SYNTHETIC_FIXTURE"
+      ],
+      "voltage_v": null,
+      "current_a": null,
+      "power_w": null,
+      "panel_temp_c": null,
+      "energy_wh": null
+    },
+    {
+      "schema_version": "0.1",
+      "message_type": "robot.status",
+      "node_id": "SG-ROBOT",
+      "boot_id": "fixture-boot-r",
+      "seq": 1,
+      "source_time_utc": null,
+      "time_quality": "unsynced",
+      "source_uptime_ms": 1000,
+      "quality": "unknown",
+      "reason_codes": [
+        "SYNTHETIC_FIXTURE"
+      ],
+      "position_valid": false,
+      "battery_voltage_v": null,
+      "soc_pct": null,
+      "charging": false
+    },
+    {
+      "schema_version": "0.1",
+      "message_type": "dock.status",
+      "node_id": "SG-DOCK",
+      "boot_id": "fixture-boot-d",
+      "seq": 1,
+      "source_time_utc": null,
+      "time_quality": "unsynced",
+      "source_uptime_ms": 1000,
+      "quality": "unknown",
+      "reason_codes": [
+        "SYNTHETIC_FIXTURE"
+      ],
+      "dock_contact_confirmed": false,
+      "motion_disabled": null,
+      "charge_allowed": false
+    }
+  ]
+}
