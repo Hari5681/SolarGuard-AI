@@ -59,3 +59,6 @@
 
 ## 2026-12-27 | Reference hardware purchasing plan
 - Added 30-line costed conditional BOM and component selection/compatibility rationale with observed Indian vendor examples and data-sheet sources, three workstream links and handover. Recommended 6 V ~2–3 W reference panels only if not already owned; three independently managed ESP32 nodes and local laptop vision; passive compliant cleaning head on supported rail-less wheeled chassis proposed, not confirmed. Full estimate ₹11,095–₹18,840, no purchases or test results. Proceed through panel/motor/battery and dock gates after actual hardware identity, dimensions, budget and mobility confirmed. Retain prior evidence unchanged.
+
+## RC car inventory update
+- User reported owning an RC car. Added conditional reuse candidate and temporarily hold robot drivetrain/power purchase recommendations pending identification and compatibility. No purchase or test and no change to functional scope; the existing costed new-build BOM is a fallback, not a final budget.

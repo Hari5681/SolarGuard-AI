@@ -76,3 +76,6 @@ Low budget path: borrow webcam/meter/USB adapter/tools and use owned prototype b
 
 ## Needed confirmation
 Existing panels and nameplate/dimensions, ESP32 label, budget, available tools/components, rail-less wheeled supported-aisle acceptance. These decisions determine the final BOM; this does not change confirmed functional architecture or mark procurement/build complete.
+
+## RC car reuse candidate — 2026-12-27
+User reports owning an RC car. Model, condition, dimensions, steering architecture, motor type/rating, controller, batterypack/charger and brush capacity are UNKNOWN. Evaluate ownership first, not an automatic replacement decision. Hold chassis, wheels, drive motors, driver, battery and charger orders until photos/labels and independent supervised compatibility checks. Use only a supported aisle; no unsupported glass travel. Existing motor/steering configuration may differ from differential drive; if suitable retain chassis, wheels and drive/steering and redesign navigation accordingly. If unsuitable, return to proposed 2WD reference. Do not connect an ESP32 directly to motors, rework an unknown battery or modify charging. Existing RC hardware is reported, not tested; cost savings not yet confirmed. Capture top/underside, brand/model, battery and charger labels and controller/drive details without unsafe disassembly.

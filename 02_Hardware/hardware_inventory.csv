@@ -13,3 +13,4 @@ Temperature sensor,PROPOSED,DS18B20 surface probe candidate,Model and reference 
 Reference light,PROPOSED,LDR first; reference PV cell preferred for quantitative irradiance,Calibrate relative signal
 Load,UNKNOWN,Known DC-rated resistor or suitable load needed,Resistance power dissipation and state
 USB supply,PROPOSED,ESP32 independent stable supply,Board rating
+RC car,REPORTED,User owns RC car; model dimensions steering motors battery condition and charger unknown,Provide exterior underside and accessible labels; assess reuse before buying chassis motors driver battery charger
