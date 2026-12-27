@@ -49,3 +49,6 @@ User has a display and wants web dashboard first; defer optional TFT. Read [desi
 
 ### Latest scope revision: numbered panels + camera verification
 User selected camera-based AI as additional evidence before maintenance decisions and rejected a permanently fixed robot. See [multimodal verification](00_Project_Master/MULTIMODAL_CAMERA_VERIFICATION.md). Camera and image model are requested, not built; actual mobile/floatable robot meaning and supported mechanical path need clarification. Earlier fixed rail concept is superseded as a choice, not approved. Auto-clean remains gated if visual evidence unavailable or uncertain.
+
+### Confirmed UI and camera priorities
+Mobile app/dashboard, web operations dashboard and offline physical display are in core; reuse existing OLED. Fixed camera first, robot-mounted camera optional only if time remains. Shared local responsive web installable app proposed to reduce duplicated code. No new implementation or tests yet.

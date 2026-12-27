@@ -47,3 +47,6 @@ Read 00_Project_Master/DESIGN_FREEZE_RECOMMENDATION.md before procurement or int
 
 ## Latest camera and mobility revision
 Read 00_Project_Master/MULTIMODAL_CAMERA_VERIFICATION.md. User wants numbered panels and AI camera confirmation of sensor-triggered issues before robot action. Fixed rails rejected; robot mobility needs clarification. Recommend one panel-facing camera and laptop local vision initially, preserve independent stop/charge safety, and handle uncertain images via manual inspection. No image or navigation tests performed.
+
+## Interface/camera confirmation
+User confirmed app/dashboard, offline physical display and fixed camera first; robot-mounted camera only if time remains. Recommend shared local responsive web/app UI and existing OLED with explicit stale/offline data and no unsafe remote commands. Keep old component evidence; no new tests or implementation.

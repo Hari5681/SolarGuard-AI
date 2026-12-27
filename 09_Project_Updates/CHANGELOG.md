@@ -42,3 +42,7 @@
 - User requested numbered panels and sensor-triggered camera AI verification before maintenance, and rejected a permanently fixed robot (exact mobile/floatable design pending clarification).
 - Added camera placement and per-panel ID/ROI mapping, image quality gates, sensor/vision fusion with unknown/manual escalation, before/after verification, dashboard evidence fields and matched sensor-only/vision-only/fusion experiments. Prior art documents visual and electrical validation already exists.
 - Preserved all prior completed evidence and independent safety veto. No new hardware, image model, mobility or test results.
+
+## Confirmed app / display / fixed-camera priority
+- User confirmed app/dashboard and offline physical display, fixed camera first; robot-mounted camera optional if time remains.
+- Proposed shared responsive local web/installable mobile UI to avoid duplicate engineering, explicit offline/stale data and authenticated commands. Existing OLED preserved; no additional TFT required now. No hardware or code changes.

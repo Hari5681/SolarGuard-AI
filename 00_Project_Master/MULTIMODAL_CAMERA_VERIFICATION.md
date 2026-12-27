@@ -29,3 +29,6 @@ Use independent labeled conditions (human inspection and controlled, safe events
 
 ## Scope changes
 Camera verification is now a requested core feature; expensive thermal/EL camera, deep-learning hardware and extra robot camera remain optional. Experimental optical witness can be deferred if RGB inspection is validated; retain as independent candidate if camera cannot adequately distinguish fine soiling. Hardware/optics exact model, budget, panel and camera geometry, training dataset, mobility design and validated thresholds remain open.
+
+## Confirmed camera priority
+User approved fixed panel-facing inspection camera as initial core scope. Robot-mounted camera explicitly optional after three-unit monitoring, safe mobile/docking operation, fusion and warehouse app/dashboard/display are working; add only if time and validation support it. Robot mobility still unresolved. Do not purchase second camera by default.
