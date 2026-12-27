@@ -35,3 +35,6 @@ The public repository is the shared engineering baseline: [Hari5681/SolarGuard-A
 
 ## Latest user decision — Option C
 Expand toward multiple independently monitored PV modules, selective robotic cleaning for suspected removable soiling, and manual inspection reports for faults the robot cannot resolve. Preserve the original staged baseline; see 00_Project_Master/OPTION_C_ROBOTIC_MAINTENANCE.md for research overlap, proposed gates and open decisions. No new hardware is verified.
+
+## Three-panel + home dock decision
+User confirmed three panels and automatic targeted cleaning/return to charging garage. Record the full job cycle and safety/charge interlocks in OPTION_C_ROBOTIC_MAINTENANCE.md; preserve existing OLED mapping and finish verified sensor baseline first. Exact motor, battery, charger, PV sizes, budget and dock remain open. No solar direct charging or unsupervised experimental charging.

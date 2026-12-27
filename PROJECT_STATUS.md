@@ -37,3 +37,6 @@ private raw data are published. No blanket claim of academic novelty.
 
 ## Latest design direction — Option C selected
 The user selected multiple panels with automatic robotic cleaning for suspected cleanable soiling and manual fault reporting for other/unresolved faults. See [Option C design proposal](00_Project_Master/OPTION_C_ROBOTIC_MAINTENANCE.md). All robot/multi-panel hardware and validation are pending; the existing single-panel baseline remains the first implementation gate.
+
+### Confirmed functional requirement: three panels and charging home
+Three panels and an automatically targeted cleaning robot with return-to-dock/charging behavior selected by user. The proposed rail-guided carriage, two-controller split and safe dock plan are still unvalidated. See the Option C design proposal. Do not treat autonomous charging, battery, motor, position, or cleaning as working yet.

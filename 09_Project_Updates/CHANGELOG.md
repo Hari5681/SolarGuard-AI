@@ -22,3 +22,8 @@
 - Located closely related published research including ICIRCA 2026 and condition-based robotic cleaning simulation; no world-first claim.
 - Recorded selective cleaning, post-action verification, bounded and independently interlocked actuation, energy benefit and escalation experiments as proposed architecture; panel count, budget and parts remain open.
 - No code or hardware changes; prior OLED and host tests preserved.
+
+## Three-panel / home-dock refinement
+- User confirmed three panels, automatic selected-panel travel, cleaning, return to home and recharge.
+- Recorded proposed shared rail carriage, tool lift, positioning, separate robot safety/charging control and recovery verification. Added prior-art references for automatic docking/charging.
+- No new physical verification, code or hardware purchase. Panel dimensions/ratings, budget, actuators and approved charging system pending.
