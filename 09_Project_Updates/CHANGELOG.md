@@ -62,3 +62,6 @@
 
 ## RC car inventory update
 - User reported owning an RC car. Added conditional reuse candidate and temporarily hold robot drivetrain/power purchase recommendations pending identification and compatibility. No purchase or test and no change to functional scope; the existing costed new-build BOM is a fallback, not a final budget.
+
+## RC Rock X model reference
+- Linked user-provided reference to Funskool Veva RC Rock X (9439200) candidate; manufacturer listing identifies nominal dimensions and included remote/cable. Internal drivetrain, power ratings, turning radius and payload remain unknown. No physical test or final purchase decision; continue conditional reuse assessment.
