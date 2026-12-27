@@ -46,3 +46,8 @@
 ## Confirmed app / display / fixed-camera priority
 - User confirmed app/dashboard and offline physical display, fixed camera first; robot-mounted camera optional if time remains.
 - Proposed shared responsive local web/installable mobile UI to avoid duplicate engineering, explicit offline/stale data and authenticated commands. Existing OLED preserved; no additional TFT required now. No hardware or code changes.
+
+## Consolidated functional scope and build gates
+- Recorded current must-have, recommended, optional and excluded features for the three-unit system in `00_Project_Master/FINAL_FUNCTIONAL_SCOPE.md`.
+- Proposed supported-aisle wheeled mobility, safe fault routing, uncertainty gate, unique fault count, bounded cleaning and comparable recovery measurement; pending mechanical design and numerical thresholds.
+- Recorded independent labeled sensor-only/image-only/fusion comparisons and mission/dock/safety verification. No new test results or implementation; prior evidence retained.
