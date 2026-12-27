@@ -1,0 +1,23 @@
+name: SolarGuard Software CI
+on:
+  pull_request:
+    paths:
+      - 'software/**'
+      - '.github/workflows/software-ci.yml'
+  push:
+    paths:
+      - 'software/**'
+      - '.github/workflows/software-ci.yml'
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate syntax and run deterministic gateway tests
+        working-directory: software
+        run: |
+          python -m compileall -q backend simulator tests
+          python -m unittest discover -s tests -v
