@@ -50,3 +50,6 @@ Read 00_Project_Master/MULTIMODAL_CAMERA_VERIFICATION.md. User wants numbered pa
 
 ## Interface/camera confirmation
 User confirmed app/dashboard, offline physical display and fixed camera first; robot-mounted camera only if time remains. Recommend shared local responsive web/app UI and existing OLED with explicit stale/offline data and no unsafe remote commands. Keep old component evidence; no new tests or implementation.
+
+## Latest functional scope decision register
+Read [FINAL_FUNCTIONAL_SCOPE.md](00_Project_Master/FINAL_FUNCTIONAL_SCOPE.md) before planning: this consolidates essential features, optional additions, rejected features, safety and evaluation. User-confirmed three-unit architecture, fixed camera first, robot camera optional, rail-less intent, targeted automatic cleaning and manual repair. Recommended free-moving wheeled supported-aisle solution is NOT confirmed; clarify only this and actual hardware inputs when needed. Reuse prior tests and preserve reported evidence; no new build or test performed.
