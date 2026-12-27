@@ -1,0 +1,15 @@
+device,signal,esp32_pin,status,notes
+OLED,GND,GND,REPORTED_WORKING,Common logic ground
+OLED,VCC,3V3,REPORTED_WORKING,Not 5V
+OLED,SCL_SCK,GPIO18,REPORTED_WORKING,SPI
+OLED,SDA_MOSI,GPIO23,REPORTED_WORKING,SPI not I2C SDA
+OLED,RES,GPIO16,REPORTED_WORKING,Check actual board variant
+OLED,DC,GPIO17,REPORTED_WORKING,Reserve; do not share with button
+OLED,CS,NONE,REPORTED_WORKING,No exposed CS; sketch uses -1
+INA219,SDA,GPIO21,PROPOSED,Classic ESP32 only check variant
+INA219,SCL,GPIO22,PROPOSED,Classic ESP32 only check variant
+DS18B20,DATA,GPIO27,PROPOSED,Confirm 3V3 pull-up and breakout
+LDR divider,ANALOG,GPIO34,PROPOSED,Classic ESP32 ADC1 input-only; 0-3V3 max by design verify board
+Buzzer,DRIVER_CONTROL,GPIO25,PROPOSED,Use suitable transistor/driver based on type
+Button,INPUT,GPIO26,PROPOSED,Use pull-up after variant check
+Audio,UNASSIGNED,NONE,UNKNOWN,No direct speaker GPIO

@@ -1,0 +1,2 @@
+# Dashboard plan
+Offline CSV viewer (index.html) loads local samples matching dataset header. Files stay in browser. It displays latest V/I/P/T/light and data source, not confirmed fault or live Wi-Fi. Later implement serial or MQTT/HTTP gateway, authentication, timestamps and sequence IDs, bounded queue, status/quality flags, stale state, event history and module ID. Test connectivity loss; local diagnostics must remain independent. No service accounts or credentials included.

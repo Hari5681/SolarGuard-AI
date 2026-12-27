@@ -1,0 +1,34 @@
+# AI handover — SolarGuard AI
+Version 0.2 | 2026-12-27 | Read this before modifying anything.
+
+## User intent
+Final-year ECE project: improve existing real-time PV fault diagnosis, produce a practical advanced embedded implementation with measurable innovation, and retain every project-related decision and test in portable files. No fabricated results. Proposed brand SolarGuard AI; older title: Advanced Embedded System for Real-Time Fault Detection and Diagnosis in Photovoltaic Modules. Recommended academic title: **Environment-Aware Edge-Based Photovoltaic Fault Diagnosis and Performance Monitoring Using ESP32**. Add “AI-enabled” only upon trained model deployment; add “predictive” only with validated forecasting.
+
+## Current verified/reported state
+- User reports working 0.96-inch six-pin SPI OLED: GND→GND, VCC→3V3, SCL/SCK→GPIO18, SDA/MOSI→GPIO23, RES→GPIO16, DC→GPIO17; no external CS. SSD1306 128×64 software SPI example worked; actual controller not independently identified.
+- ESP32 available; exact board/variant unknown. GPIO17 must remain reserved; proposed other pins are NOT verified.
+- LDR and buzzer available; exact module/polarity and final working test unknown. Speaker red/black reported as “403watts” (interpreted provisionally as 4Ω 3W; verify label), amplifier available (LM386 suggested previously, model unknown). No capacitor reported; speaker audio failed. Do not drive a low-impedance speaker from GPIO. No lamp assumed.
+- Arduino IDE setup/compilation issues were reported; no confirmed fix or upload. Earlier setup script exists in user history, not run here.
+- Solar panel rating, sensor models, load and supply not confirmed. No calibrated measurements, real labels, trained model, latency/accuracy metrics, or finished live dashboard.
+
+## Evidence sources and conclusions
+Earlier shared chats were reviewed in the original archive; technical continuity is summarized in 09_Project_Updates/PRIOR_WORK.md. Private links and PDFs are omitted from the public repo. IAR11-001 (2026, pp. 5–8) proposes SVM/CNN, sensor monitoring and wireless/edge processing; prototype photograph and plots do not establish numerical accuracy. Teta et al. IEEE Access (2024), DOI 10.1109/ACCESS.2024.3520490, reports 97.36% clean and 91.67% noisy on GPVS-Faults, not our hardware. Authors explicitly identify mixed faults and online diagnosis as future work (printed pp. 194800–194801). Two supplied copies are byte-identical; archived once. Prior study guide is AI-generated explanatory material, based on Arduino UNO recommendations; do not mix its pins with ESP32. Link directory is pointers, not five full articles.
+
+## Architecture and priorities
+P0: safe USB-powered controller plus separate small isolated DC PV/load branch; identify board, PV specs, current/voltage measurement breakout and surface temperature sensor; preserve OLED. Calibrate light reference and known fixed load, log voltage/current/temperature/light.
+P1: expected power baseline fitted only to healthy data (same load), residual with quality gating and temporal persistence; explain reasons, report ambiguous/unknown, low light, sensor errors separately. Local OLED and optional buzzer; no mains or deliberate short/hotspot testing.
+P2: train compact ML using independent labeled sessions, compare fixed threshold vs normalized rule vs small tree/logistic model. Export only when held-out results and on-device inference are verified. Local diagnosis must work without network.
+P3: optional dual light reference (clean and panel-adjacent), trend warning, module IDs, mobile dashboard, audio via appropriate module; optional multi-panel/thermal imaging only after MVP. Not a safety protection device.
+Core question: Does environment compensation reduce false alarms at comparable recall on the same held-out physical runs?
+
+## Where to work
+Read PROJECT_MASTER, research analysis, pin map, test plan, and newest changelog. Update files on every meaningful project turn: exact evidence, new choices, code versions and open risks. Append dated entry; adjust master and this handover if facts change. Raw data immutable; processed data reproducible. Keep test evidence and measured claims linked to run IDs. Never treat suggestions or synthetic demo outputs as physical results. Do not save unrelated chats or passwords.
+
+## Next action
+Ask user for front/back ESP32 photo or exact board model, PV nameplate, sensor/amp labels and photos, load type and available budget. Keep the existing reported OLED success; capture a photo/log if available or retest only when a change or specific evidence need justifies it. Test unverified buzzer/LDR individually. Identify safe sensor wiring before integrated firmware. Current repo contains a portable synthetic rule prototype, strengthened host tests, and expected-power fitting scaffolding; not complete sensor integration.
+
+## To another AI
+Open the latest public GitHub repository, read AGENTS.md and PROJECT_STATUS.md, and inspect relevant records. Use the original private archive only for authorized source-paper access. Continue from latest dated entry. Explain uncertainty, avoid changing confirmed OLED wiring without evidence, and don't claim automatic syncing across AI platforms.
+
+## v0.2 continuity and validation
+The public repository is the shared engineering baseline: [Hari5681/SolarGuard-AI](https://github.com/Hari5681/SolarGuard-AI). Follow AGENTS.md and PROJECT_STATUS.md; do not repeat source audits or completed component work without a new reason. The portable rule engine passed 29 synthetic C++ checks; the measured-only calibration scaffold passed five Python unit tests. No real fit, classifier training or ESP32 upload was performed. Reference source PDFs and raw/private records stay outside public Git.

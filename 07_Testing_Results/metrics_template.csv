@@ -1,0 +1,1 @@
+experiment_id,model_version,split_id,n_sessions,n_events,accuracy,macro_f1,balanced_accuracy,healthy_false_alarm_rate,event_recall,abstention_rate,median_latency_s,p95_latency_s,flash_bytes,peak_ram_bytes,evidence_path

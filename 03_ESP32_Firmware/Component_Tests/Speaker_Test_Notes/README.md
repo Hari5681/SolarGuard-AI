@@ -1,0 +1,1 @@
+Speaker test postponed: exact amp model, supply, input/output topology, capacitor and speaker rating are unverified. Do not attach speaker to ESP32 or guess wiring. Once photos confirm amplifier circuit, create its own isolated test sketch. Passive buzzer also needs a separate tone/driver test selected for the actual board and Arduino core.

@@ -1,0 +1,13 @@
+Baseline v0.1:
+PASS: original synthetic rule-state assertions; Python syntax check and blank-data rejection.
+No Arduino build or physical measurements.
+
+v0.2 / 2026-12-27 IST:
+PASS: 29 synthetic C++ host checks, compiled with C++11 -Wall -Wextra -Werror -pedantic.
+PASS: 5 Python unit tests for healthy-reference domain, rank, group separation,
+      validation metrics and measured-data/schema safeguards.
+PASS: Python syntax check of both training/calibration starters.
+PASS: empty dataset rejected by baseline fitter (exit 2) and classifier (exit 1).
+No model artifacts written from the empty CSV.
+Not run: Arduino compilation/upload, Windows PowerShell, physical measurements,
+live dashboard, or hardware/software parity. No new physical evidence.

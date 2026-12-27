@@ -1,0 +1,1 @@
+run_id,sample_index,elapsed_ms,timestamp_utc,module_id,load_id,load_expected_connected,voltage_v,current_a,panel_temp_c,light_raw,light_rel,sensor_valid,expected_power_w,label,source,calibration_id,firmware_version,event_id

@@ -1,0 +1,15 @@
+item,status,reported_or_proposed_details,next_evidence
+ESP32,REPORTED,Available; exact variant unknown,Board front/back and marking
+OLED,REPORTED_WORKING,0.96 inch 6 pin SPI; SSD1306 example worked,Capture prior photo/log if available; retest only if necessary
+LDR,REPORTED,Available; module and polarity unknown,Photo and ADC test
+Buzzer,REPORTED,Available; active/passive unknown,Label and isolated test
+Push button,UNKNOWN,Previously mentioned; working state and pin not confirmed,Continuity and test
+Speaker,REPORTED,Red/black leads; 4 ohm 3 W interpretation tentative; no sound,Read label and test amplifier
+Amplifier,REPORTED,Available; possible LM386 not confirmed,Board label and specs
+Capacitor,REPORTED_NOT_AVAILABLE,User previously said no capacitor,Verify required circuit components
+PV module,UNKNOWN,No rating confirmed,Nameplate Voc Isc Vmp Imp and watts
+Voltage/current sensor,PROPOSED,INA219 candidate if actual ratings suitable,Module specs and meter calibration
+Temperature sensor,PROPOSED,DS18B20 surface probe candidate,Model and reference thermometer
+Reference light,PROPOSED,LDR first; reference PV cell preferred for quantitative irradiance,Calibrate relative signal
+Load,UNKNOWN,Known DC-rated resistor or suitable load needed,Resistance power dissipation and state
+USB supply,PROPOSED,ESP32 independent stable supply,Board rating

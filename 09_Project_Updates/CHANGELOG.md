@@ -1,0 +1,18 @@
+# Append-only project updates
+## 2026-12-27 | v0.1 | repository initialization
+- Reviewed both shared conversations in browser and five PDFs (four unique, one duplicate).
+- Adopted provisional name SolarGuard AI and environment-aware fault-diagnosis scope.
+- Preserved user-reported OLED wiring; other pins speculative pending board confirmation.
+- Documented limitations of existing research and proposed staged evaluation.
+- Added starter code, synthetic demo, blank dataset and results templates, and Windows maintenance script.
+- No real measurement, firmware upload or performance benchmark claimed.
+
+## 2026-12-27 | v0.2 | GitHub public baseline and project continuity
+- Reused the existing v0.1 archive as the baseline; retained the photovoltaic diagnosis scope and proposed research-aligned title, pending guide approval.
+- Added AGENTS.md and PROJECT_STATUS.md, consolidated portable AI handover and resume instructions, and documented status gates.
+- Preserved reported OLED mapping and marked all unverified pin allocations appropriately; do not repeat completed bring-up without a reason.
+- Improved diagnostic state code and numeric guards while preserving its interface.
+- Added measured-only healthy-reference fitting scaffold with explicit held-out runs, bounded prediction, error and coverage reporting.
+- Host verification: 29 C++ checks and five Python unit tests passed. Both scripts reject empty data. No Arduino build, training on real samples, or new hardware test.
+- Public publication excludes the four original PDFs and private chat links; technical summaries and blank records retained. The original private ZIP remains unchanged.
+- Next gate: identify board, LDR and buzzer, PV/reference/load and amplifier/speaker ratings; capture tests of unverified hardware.

@@ -1,0 +1,1 @@
+No physical data supplied. Place original logs here locally; never overwrite. This directory is ignored in the public Git repository apart from this README. Review and authorize any dataset publication first.
