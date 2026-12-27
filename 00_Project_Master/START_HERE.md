@@ -35,3 +35,6 @@ Git is the durable source of truth; a new chat must read it explicitly. Automati
 
 ## First gate
 Photograph/identify the exact ESP32 and remaining parts; obtain actual specifications and dimensions of all 3 PV panels, available budget, panel mounting geometry, intended mobility, and battery/charger requirements before wiring/purchasing. In parallel, plan test fixtures, typed interface, replay and local dashboard without touching hazardous hardware. Current reported working OLED mapping is recorded. Previous 29 C++ synthetic checks and 5 Python baseline tests remain existing evidence only.
+
+## Procurement reference
+Before purchasing, check [component selection and price planning](../02_Hardware/COMPONENT_SELECTION_AND_BUDGET.md) and [CSV BOM](../02_Hardware/PROPOSED_BOM.csv); proposed values and gated parts only, no purchase approval. Confirm existing panel labels/dimensions, budget, available parts and robot geometry, then finalize actual items. Do not repeat reported OLED test or buy duplicates.

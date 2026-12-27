@@ -7,3 +7,6 @@
 - Reuse reported ESP32 and OLED facts; exact board variant and safe pins still unknown, OLED belongs warehouse UI concept but actual wiring is unchanged. Check camera power/host connection. 
 - Deliverables: inventory, panel/channel/ROI mapping, safe circuit & calibration procedure after specs, measurement logs, validation of real three channels and images.
 - Tests: calibrated channel comparison, stable acquisition, status on disconnect, correct ROI and camera quality, low light and reference validity.
+
+## Reference bill of materials (2026-12-27)
+Read [component selection and budget](../../02_Hardware/COMPONENT_SELECTION_AND_BUDGET.md) and [proposed CSV BOM](../../02_Hardware/PROPOSED_BOM.csv). This is a reference costed design, not selected/purchased hardware. The user has not yet confirmed existing panel labels/dimensions, final budget or rail-less robot geometry. Follow staged procurement gates (A panel, B mobility, C protected pack and dock). Reuse reported inventory; no new physical tests or pin changes.

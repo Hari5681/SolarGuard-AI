@@ -12,7 +12,7 @@ Three independently monitored PV panels, fixed-camera verification, one mobile r
 6. [Research analysis](01_Research_Papers/RESEARCH_ANALYSIS.md) and [change log](09_Project_Updates/CHANGELOG.md).
 
 ## Code, hardware and evidence
-- [02_Hardware](02_Hardware): inventory, pin map, safe bench/calibration guides.
+- [02_Hardware](02_Hardware): inventory, pin map, safe bench/calibration guides, [proposed BOM and budget](02_Hardware/COMPONENT_SELECTION_AND_BUDGET.md), [CSV BOM](02_Hardware/PROPOSED_BOM.csv).
 - [03_ESP32_Firmware](03_ESP32_Firmware): existing OLED starter, component tests, synthetic diagnostic engine and host tests. Do not duplicate.
 - [04_AI_Machine_Learning](04_AI_Machine_Learning): healthy reference/model starter; no trained measured model yet.
 - [05_Datasets](05_Datasets): schema, blank templates; no real measurements supplied.

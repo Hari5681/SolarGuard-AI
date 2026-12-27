@@ -6,3 +6,6 @@
 - Battery/pack protection, matched rated charger and dock contact/interlock concept jointly with warehouse. Charge permission independently verified, motor inhibit during charging; no guessed lithium charger or wiring.
 - Physical emergency stop and local independent safety outputs; test stop, obstruction, edge, lost position, low reserve and reset on dummy surface.
 - Deliverables: geometry, mobility decision, component/spec list, approved wiring, prototype notes, safe dummy-surface tests, dock interface.
+
+## Reference bill of materials (2026-12-27)
+Read [component selection and budget](../../02_Hardware/COMPONENT_SELECTION_AND_BUDGET.md) and [proposed CSV BOM](../../02_Hardware/PROPOSED_BOM.csv). This is a reference costed design, not selected/purchased hardware. The user has not yet confirmed existing panel labels/dimensions, final budget or rail-less robot geometry. Follow staged procurement gates (A panel, B mobility, C protected pack and dock). Reuse reported inventory; no new physical tests or pin changes.
