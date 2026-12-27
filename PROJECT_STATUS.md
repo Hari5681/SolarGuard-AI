@@ -34,3 +34,6 @@ rather than treating an already-reported success as a fresh task.
 This is the sanitized public copy; the original archive retains the four private
 PDFs and original technical conversation references. No personal chat URLs or
 private raw data are published. No blanket claim of academic novelty.
+
+## Latest design direction — Option C selected
+The user selected multiple panels with automatic robotic cleaning for suspected cleanable soiling and manual fault reporting for other/unresolved faults. See [Option C design proposal](00_Project_Master/OPTION_C_ROBOTIC_MAINTENANCE.md). All robot/multi-panel hardware and validation are pending; the existing single-panel baseline remains the first implementation gate.

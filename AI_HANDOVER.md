@@ -32,3 +32,6 @@ Open the latest public GitHub repository, read AGENTS.md and PROJECT_STATUS.md, 
 
 ## v0.2 continuity and validation
 The public repository is the shared engineering baseline: [Hari5681/SolarGuard-AI](https://github.com/Hari5681/SolarGuard-AI). Follow AGENTS.md and PROJECT_STATUS.md; do not repeat source audits or completed component work without a new reason. The portable rule engine passed 29 synthetic C++ checks; the measured-only calibration scaffold passed five Python unit tests. No real fit, classifier training or ESP32 upload was performed. Reference source PDFs and raw/private records stay outside public Git.
+
+## Latest user decision — Option C
+Expand toward multiple independently monitored PV modules, selective robotic cleaning for suspected removable soiling, and manual inspection reports for faults the robot cannot resolve. Preserve the original staged baseline; see 00_Project_Master/OPTION_C_ROBOTIC_MAINTENANCE.md for research overlap, proposed gates and open decisions. No new hardware is verified.

@@ -16,3 +16,9 @@
 - Host verification: 29 C++ checks and five Python unit tests passed. Both scripts reject empty data. No Arduino build, training on real samples, or new hardware test.
 - Public publication excludes the four original PDFs and private chat links; technical summaries and blank records retained. The original private ZIP remains unchanged.
 - Next gate: identify board, LDR and buzzer, PV/reference/load and amplifier/speaker ratings; capture tests of unverified hardware.
+
+## Option C design discussion — proposed extension
+- User selected multiple panels, robotic cleaning for cleanable problems and manual reporting for other problems.
+- Located closely related published research including ICIRCA 2026 and condition-based robotic cleaning simulation; no world-first claim.
+- Recorded selective cleaning, post-action verification, bounded and independently interlocked actuation, energy benefit and escalation experiments as proposed architecture; panel count, budget and parts remain open.
+- No code or hardware changes; prior OLED and host tests preserved.
