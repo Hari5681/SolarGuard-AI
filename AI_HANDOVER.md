@@ -38,3 +38,6 @@ Expand toward multiple independently monitored PV modules, selective robotic cle
 
 ## Three-panel + home dock decision
 User confirmed three panels and automatic targeted cleaning/return to charging garage. Record the full job cycle and safety/charge interlocks in OPTION_C_ROBOTIC_MAINTENANCE.md; preserve existing OLED mapping and finish verified sensor baseline first. Exact motor, battery, charger, PV sizes, budget and dock remain open. No solar direct charging or unsupervised experimental charging.
+
+## Latest design: three-unit control station
+User selected solar monitoring, autonomous robot, and central warehouse/control station with dashboard/display, whole-system health and buzzer for difficult/multiple faults. Read 00_Project_Master/THREE_UNIT_CONTROL_STATION.md. Centralizes telemetry/queue/history, not physical safety; critical alarms immediate, proposed multiple-warning count >3 configurable and not yet confirmed. Keep previous verified pin mapping and evidence. Hardware/design details remain proposed.

@@ -40,3 +40,6 @@ The user selected multiple panels with automatic robotic cleaning for suspected 
 
 ### Confirmed functional requirement: three panels and charging home
 Three panels and an automatically targeted cleaning robot with return-to-dock/charging behavior selected by user. The proposed rail-guided carriage, two-controller split and safe dock plan are still unvalidated. See the Option C design proposal. Do not treat autonomous charging, battery, motor, position, or cleaning as working yet.
+
+### Three independent units and central control station
+User confirmed PV monitoring, robot, and smart warehouse with live display, dashboard, panel and robot health, alarms and charging. See [three-unit design](00_Project_Master/THREE_UNIT_CONTROL_STATION.md). Three separate ESP32 nodes recommended; existing OLED remains reported working. Severity-based immediate alarm plus proposed configurable >3 distinct warning-event count; confirm threshold intent. No implementation/hardware verification yet.

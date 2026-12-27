@@ -27,3 +27,8 @@
 - User confirmed three panels, automatic selected-panel travel, cleaning, return to home and recharge.
 - Recorded proposed shared rail carriage, tool lift, positioning, separate robot safety/charging control and recovery verification. Added prior-art references for automatic docking/charging.
 - No new physical verification, code or hardware purchase. Panel dimensions/ratings, budget, actuators and approved charging system pending.
+
+## Three-unit control station design discussion
+- User confirmed distinct solar monitoring unit, autonomous cleaning robot and smart warehouse with complete display/dashboard, health, charging and buzzer.
+- Recorded recommended node responsibilities, local telemetry/job IDs, stale-data handling, dashboard views, control modes and severity/deduplicated alarm policy. Multiple-warning default candidate >3 distinct unresolved warnings, pending confirmation; critical alert never waits for a count.
+- No physical or software implementation changes; previous tests preserved. Budget, board/PV ratings, displays and charger remain pending.
