@@ -1,4 +1,7 @@
 # Architecture and algorithm
+**Current three-unit diagrams:** [SYSTEM_FLOWCHARTS.md](../00_Project_Master/SYSTEM_FLOWCHARTS.md), [FINAL_FUNCTIONAL_SCOPE.md](../00_Project_Master/FINAL_FUNCTIONAL_SCOPE.md), [INTERFACE_CONTRACT.md](../00_Project_Master/INTERFACE_CONTRACT.md). The original one-panel diagram below is the bench-stage baseline rather than final system architecture.
+
+## Initial monitoring architecture (historical)
 ```mermaid
 flowchart LR
  PV[Isolated PV module] --> L[Known rated DC load]

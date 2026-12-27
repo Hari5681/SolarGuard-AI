@@ -1,5 +1,5 @@
 # AI handover — SolarGuard AI
-Version 0.2 | 2026-12-27 | Read this before modifying anything.
+Version 0.3 | 2026-12-27 | Read this before modifying anything.
 
 ## User intent
 Final-year ECE project: improve existing real-time PV fault diagnosis, produce a practical advanced embedded implementation with measurable innovation, and retain every project-related decision and test in portable files. No fabricated results. Proposed brand SolarGuard AI; older title: Advanced Embedded System for Real-Time Fault Detection and Diagnosis in Photovoltaic Modules. Recommended academic title: **Environment-Aware Edge-Based Photovoltaic Fault Diagnosis and Performance Monitoring Using ESP32**. Add “AI-enabled” only upon trained model deployment; add “predictive” only with validated forecasting.
@@ -53,3 +53,6 @@ User confirmed app/dashboard, offline physical display and fixed camera first; r
 
 ## Latest functional scope decision register
 Read [FINAL_FUNCTIONAL_SCOPE.md](00_Project_Master/FINAL_FUNCTIONAL_SCOPE.md) before planning: this consolidates essential features, optional additions, rejected features, safety and evaluation. User-confirmed three-unit architecture, fixed camera first, robot camera optional, rail-less intent, targeted automatic cleaning and manual repair. Recommended free-moving wheeled supported-aisle solution is NOT confirmed; clarify only this and actual hardware inputs when needed. Reuse prior tests and preserve reported evidence; no new build or test performed.
+
+## Latest execution hub (read before earlier historical scope)
+User requested three dedicated chats and hardware/software plans with all useful advanced features retained as gated work. [START_HERE.md](00_Project_Master/START_HERE.md) contains exact startup prompts plus links to the three workstreams, flowcharts, contract and acceptance. Main is canonical; no chat is presumed to remember updates automatically. Review latest commit, project status, unit status and changelog; resume the first incomplete gate. Canonical IDs SG-P01–SG-P03; P01–P03 are short display labels. Proposed expanded academic title is in README (guide/evidence pending). Keep the one-panel original design as first calibrated bench stage, not final scope. No new physical tests, no implemented robot/dashboard/AI claims; no repeated OLED test. Begin by confirming PV dimensions/ratings, ESP32 board and parts, budget, robot movement/geometry, battery/charging; work only on safe simulation/plans until relevant hardware inputs arrive.

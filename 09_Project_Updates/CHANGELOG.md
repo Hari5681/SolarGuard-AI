@@ -51,3 +51,8 @@
 - Recorded current must-have, recommended, optional and excluded features for the three-unit system in `00_Project_Master/FINAL_FUNCTIONAL_SCOPE.md`.
 - Proposed supported-aisle wheeled mobility, safe fault routing, uncertainty gate, unique fault count, bounded cleaning and comparable recovery measurement; pending mechanical design and numerical thresholds.
 - Recorded independent labeled sensor-only/image-only/fusion comparisons and mission/dock/safety verification. No new test results or implementation; prior evidence retained.
+
+## 2026-12-27 | v0.3 | Three-workstream execution plan
+- User requested retain advanced features, improve flowcharts, separate three dedicated chats and hardware/software work for each. Added execution hub/prompts, priority register, six Mermaid flows, shared protocol proposal, integration acceptance matrix and nine workstream docs. Main remains canonical.
+- Clarified old one-panel scope is initial calibrated bench milestone, not final architecture; linked current three-unit scope. Proposed expanded academic title pending guide/evidence. Canonical SG-P01–SG-P03 IDs.
+- All advanced features are planned and appropriately gated; mobility, ratings, battery/charge design, budget, component choices and thresholds still open. Prior evidence unchanged; no new implementation, hardware tests, firmware uploads, trained model, or measured accuracy. Next G0, then one calibrated monitoring channel; simulated software work can begin in parallel.

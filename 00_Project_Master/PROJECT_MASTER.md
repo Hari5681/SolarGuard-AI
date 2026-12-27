@@ -1,4 +1,9 @@
-# Master engineering specification
+# Master engineering specification — current and baseline
+**Current scope (v0.3):** the authoritative final architecture is three numbered PV panels with independent measurements, fixed-camera AI verification, rail-less mobile cleaning robot (exact mobility unresolved), warehouse/dock with local OLED/buzzer and shared web/mobile dashboard, targeted cleaning and manual fault escalation. [Functional scope](FINAL_FUNCTIONAL_SCOPE.md), [feature register](ADVANCED_FEATURE_REGISTER.md), [flowcharts](SYSTEM_FLOWCHARTS.md), [shared contract](INTERFACE_CONTRACT.md), [stage gates](ROADMAP.md) and [execution hub](START_HERE.md) supersede conflicting historical scope. No grid connection or automatic electrical repair. The original single-panel plan below is retained as **first calibrated bench milestone**; optional ML references there concern initial baseline, while fixed-camera evidence and validated visual AI are now planned core.
+
+---
+
+## Original single-panel baseline (historical, retained)
 ## Problem and objective
 PV output falls with clouds, temperature, load changes and faults; fixed low-power alarms confuse these effects. Build a low-cost, explainable edge monitor for an isolated small PV module. Distinguish genuine loss candidates from expected low-light conditions, communicate reasons, and quantify improvement against a simple baseline.
 

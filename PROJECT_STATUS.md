@@ -1,10 +1,11 @@
-# Project status — v0.2
+# Project status — v0.3
 **Last reviewed:** 2026-12-27 IST
 
 **Public project:** [Hari5681/SolarGuard-AI](https://github.com/Hari5681/SolarGuard-AI)
 
 **Brand:** SolarGuard AI
-**Proposed academic title:** Environment-Aware Edge-Based Photovoltaic Fault Diagnosis and Performance Monitoring Using ESP32
+**Proposed academic target title (guide approval pending):** SolarGuard AI: Intelligent Photovoltaic Monitoring, Visual Fault Verification and Autonomous Selective Cleaning
+**Earlier initial monitoring title:** Environment-Aware Edge-Based Photovoltaic Fault Diagnosis and Performance Monitoring Using ESP32
 The prior research concerns photovoltaic fault diagnosis, not a street-light controller.
 Academic title and advanced AI wording remain subject to guide approval and evidence.
 
@@ -55,3 +56,14 @@ Mobile app/dashboard, web operations dashboard and offline physical display are 
 
 ### Consolidated functional scope — 2026-12-27
 Use [final functional scope](00_Project_Master/FINAL_FUNCTIONAL_SCOPE.md) as the current priority register (core, enhancements, exclusions and validation). Three units and fixed-camera-first workflow remain the agreed direction. Wheeled adjacent-aisle robot and single shared responsive UI are recommendations; mobility design, dimensions, budget, ratings, model and numerical thresholds remain open. No new testing or implementation. Next gate: resolve these inputs and safely validate monitoring before building autonomous mechanics.
+
+## v0.3 execution readiness — current authority
+User requested advanced features be retained in the plan, three dedicated chats and clear hardware/software workstreams. Read [start hub](00_Project_Master/START_HERE.md), [feature register](00_Project_Master/ADVANCED_FEATURE_REGISTER.md), [system diagrams](00_Project_Master/SYSTEM_FLOWCHARTS.md), [interface](00_Project_Master/INTERFACE_CONTRACT.md) and [acceptance](00_Project_Master/INTEGRATION_AND_ACCEPTANCE.md).
+
+| Unit | Hardware | Software | Next gate |
+|---|---|---|---|
+| [Panel](10_Workstreams/01_Panels/README.md) | Board/panel/load/sensor identification and calibration pending | Reuse synthetic diagnosis/healthy-reference starters; fixed RGB and fusion planned | G0/G1 |
+| [Robot](10_Workstreams/02_Robot/README.md) | Mobility, geometry, components, battery and charger not confirmed | Local safe motion/job state machine planned | G0/G3 |
+| [Warehouse](10_Workstreams/03_Warehouse/README.md) | OLED reported working, buzzer/dock pending | Existing offline CSV viewer; local hub/app/queue planned | G0/G4 |
+
+No new physical test, firmware upload or trained model. G0 remains open: panel specs/dimensions, board labels, budget, actual parts, supported mobility and battery/charger choice. All advanced features have mandatory/advanced/stretch tiers; do not order deferred hardware or claim automatic operation. New title is proposed, not approved. Preserve benchmark evidence and start with the panel monitoring gate while robot/warehouse preparation can proceed independently.
