@@ -1,17 +1,25 @@
-# 02 — Autonomous Robot — hardware plan
-**PROPOSED.** No final ratings/pin allocations; all purchases and wiring are gated.
-- Obtain panel dimensions, mounting height/tilt, aisle width and surface, frame support, brush reach and allowable cleaning method before selecting chassis. Rail-less wheeled concept is recommended, tracked alternative if justified; no unsupported glass travel, no rooftop/hovering default.
-- Select motors, driver, wheels, mechanical stops/obstacle sensors and feedback after load/traction and safe stall/current requirements. Separate actuator and controller power according to verified ratings, with appropriate protection. 
-- Soft dry surface-compatible brush, bounded contact/force and replaceable cleaning element. Dummy panel fixture and supervised mechanical trials first; no water or abrasive cleaning.
-- Battery/pack protection, matched rated charger and dock contact/interlock concept jointly with warehouse. Charge permission independently verified, motor inhibit during charging; no guessed lithium charger or wiring.
-- Physical emergency stop and local independent safety outputs; test stop, obstruction, edge, lost position, low reserve and reset on dummy surface.
-- Deliverables: geometry, mobility decision, component/spec list, approved wiring, prototype notes, safe dummy-surface tests, dock interface.
+# Phase 02 custom 4-wheel BOM gate (not purchase-approved)
+**Selected architecture:** separate custom four-wheel rigid chassis, supported floor travel, no RC car, no permanently fixed rails. All exact part ratings and purchase counts subject to geometry and inventory review. Do not overwrite the historical 2WD reference BOM silently.
 
-## Reference bill of materials (2026-12-27)
-Read [component selection and budget](../../02_Hardware/COMPONENT_SELECTION_AND_BUDGET.md) and [proposed CSV BOM](../../02_Hardware/PROPOSED_BOM.csv). This is a reference costed design, not selected/purchased hardware. The user has not yet confirmed existing panel labels/dimensions, final budget or rail-less robot geometry. Follow staged procurement gates (A panel, B mobility, C protected pack and dock). Reuse reported inventory; no new physical tests or pin changes.
+| Candidate | Qty | Selection / compatibility gate |
+|---|---:|---|
+| Custom chassis, plate, motor mounts, screws | 1 set | Dimensions and payload from site survey |
+| Tires, matching wheels and hubs | 4 | Grip, diameter, shaft attachment, scrub clearance |
+| Brushed geared motors with encoders | 4 preferred | All stall/nominal current, torque, RPM, output shaft and wheel geometry known |
+| Dual-channel H-bridge motor drivers | 2 if 4 independently controlled motors | Each channel must support motor **stall** and operating current, supply and heat |
+| Robot ESP32 | 1 allocated | Existing available board may belong to Phase 01/03; verify actual model |
+| MPU6050 | 1 owned per user | Reuse; verify I2C breakout logic and module supply |
+| 3+ reflective floor sensors | 1 assembly | Logic-level compatible and tested under site illumination |
+| Distinct floor panel-ID markers/sensing | 3+ | Physical identity check independent of marker counting |
+| Front distance obstacle sensor | 1 candidate | ToF/ultrasonic per surface/light range; bumper independently |
+| Bumper switches | at least 2 | Fail-safe local stop feedback |
+| Retractable replaceable microfiber head, mounts and lift | 1 assembly | Effective complete coverage and pad force/range measured first |
+| Upper and lower actuator end-switches | 2 | Travel limit confirmation; do not rely only on servo angles |
+| NC latching emergency stop and correctly rated fuse/power cutoff | 1 set | Physically disables motor and cleaning-actuator energy |
+| Protected pack + manufacturer-matched charging device | 1 set | Select after measured mission energy/current, pack protections, dock review |
+| Matched DC regulators, divider/pack monitor, harness | 1 set | Compatible logic voltage, supply protection, noise/grounding |
+| Dock alignment sensor/guide and independent charge/motion interlock | 1 set | Phase 03 interface; charging disabled until tested |
 
-## RC car reuse candidate — 2026-12-27
-User reports owning an RC car. Model, condition, dimensions, steering architecture, motor type/rating, controller, batterypack/charger and brush capacity are UNKNOWN. Evaluate ownership first, not an automatic replacement decision. Hold chassis, wheels, drive motors, driver, battery and charger orders until photos/labels and independent supervised compatibility checks. Use only a supported aisle; no unsupported glass travel. Existing motor/steering configuration may differ from differential drive; if suitable retain chassis, wheels and drive/steering and redesign navigation accordingly. If unsuitable, return to proposed 2WD reference. Do not connect an ESP32 directly to motors, rework an unknown battery or modify charging. Existing RC hardware is reported, not tested; cost savings not yet confirmed. Capture top/underside, brand/model, battery and charger labels and controller/drive details without unsafe disassembly.
+**No purchase authorization** for motors, drivers, pack, charger or lift until W/L/tilt, aisle access, load torque and actual part labels are known. A TB6612FNG has 2 output channels and is not automatically adequate for 4 motors. L298N may waste battery power and still needs motor ratings. Motors must never be wired directly to an ESP32. Drivers and actuators use an appropriate separately fused supply; robot ESP32 + sensors have stable regulation; common signal reference only where appropriate. E-stop is hardwired and independently tested; software status alone cannot make a circuit safe.
 
-## RC car model candidate — 2026-12-27
-User shared a reference image and search result matching **Funskool / Veva Toys RC Rock X (product code 9439200, 1:18 marketed scale)**. Manufacturer page https://funskoolindia.com/product/rc-rock-x/ lists nominal shell dimensions 22 x 11.5 x 11.5 cm, metal shell, large tyres, shock absorber, supplied remote and USB-C cable; advertised runtime/range are vendor claims, not actual robot performance. Retail reference https://toycra.com/products/veva-toys-rc-rock-x-1-18-scale. Actual user car variant/label and internal electronics remain unverified. Candidate may be used as a supported-aisle rover if steering accuracy/turning clearance, motor current, brush force/payload, traction, local stopping and position feedback pass supervised dummy-surface tests. Original steering may not be differential drive, so do not assume 2WD control or encoder compatibility. Suspension and larger wheels can shift brush contact; use a compliant arm only after geometry validation. Need actual exterior/underside, accessible battery/charger label, and remote/steering behavior. Keep drivetrain and battery/charger purchases held; protect original charging interface and use only manufacturer-compatible solution after design validation. No new physical tests or purchases.
+**Provisional classic ESP32 pin candidates, NOT a verified wiring diagram:** I2C SDA 21/SCL 22; line sensors input 34/35/32 (GPIO34/35 need external bias if used digital); motor groups PWM/DIR candidate 25/26 and 27/14. These two groups do not allocate four independent encoders, standby and four H-bridge channel signals. Final wiring is blocked on real ESP32, module/driver models and power ratings. Keep working OLED on its separate controller unchanged.

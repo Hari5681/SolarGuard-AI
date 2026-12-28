@@ -1,8 +1,20 @@
-# 02 — Autonomous Robot — software plan
-**PROPOSED.** Implement incrementally after dependencies. Existing starter code retained; synthetic and measured evidence remain distinct.
-- Build local nonblocking finite state machine: safe idle → preflight → navigate → confirm target → bounded clean → return → dock confirm → charge/idle or safe stop. Position validation, local interlocks, watchdog and timeout always override commands.
-- Use shared target registry and job IDs; reject invalid/stale/duplicate or unknown targets, insufficient reserve, obstruction or charging. Persist job execution state and report outcome; no direct unsafe retry or resumption after reset.
-- Implement dock handshake with warehouse and safe verified return policy; failed dock or unknown position stops/reports, not blindly navigate. Explicit charge confirmation; battery SOC only if validated, otherwise voltage/unknown.
-- Publish robot.status, job.ack/result, fault reason, measured energy/time if available. Local controls remain safe on loss of hub/Internet.
-- Advanced after core: path/energy efficiency, job-aware reserve, wear/maintenance reminders. Robot-mounted camera stretch only as user decided.
-- Tests: replay job state machine; duplicates/reboot/expiry; lost link/target, stop, obstruction, low reserve, failed docking, interlock, measured mission/dock success. Demonstrate dummy then approved PV substrate.
+# Phase 02 robot software implementation gates
+Status: **design/prototype only**. Shared message contract is ../../00_Project_Master/INTERFACE_CONTRACT.md v0.1. Robot controls local safety; warehouse controls queue; panel+camera only propose a cleaning event.
+
+1. Pure host-testable safety gate: reject invalid SG-P01–SG-P03 target, expired/unauthenticated/duplicate jobs, inadequate reserve, stale link, unsafe tilt, obstacle/bumper, lost position and non-retracted pad. Never accept a cleaning decision solely from AI text.
+2. USB-only independent sensor tests: MPU6050, line, unique marker, bumper and obstacle sensing. Calibrate, log failing cases; no motor power yet.
+3. Rated motor bench: wheel-off-ground first, individual driver/current checks, hardwired E-stop, tool-upper-limit interlock, fuse and brownout.
+4. Fixed test floor: start dock -> follow aisle line -> verify physically unique P01/P02/P03 ID -> approach -> bounded cleaning on exact-size dummy -> retract -> return to dock with charge electrically disabled.
+5. Controlled communication: warehouse-issued job_id and expiry, valid target config rev and evidence authorization; durable dedupe and idempotent ACKs. Link timeout must inhibit movement; return on outage is not assumed safe.
+6. Battery and docking with pack-specific cutoff, measured reserve, mechanical alignment, charger motion-exclusion and battery protection. No improvised lithium charging. Low-voltage return only after actual energy model and reliable localization are validated.
+
+Safety transition diagram:
+```
+IDLE -> PREFLIGHT -> NAVIGATE -> VERIFY_TARGET -> CLEAN_BOUNDED
+ |        |             |                |               |
+ +--------+-------------+----------------+---------------+--> LATCHED_SAFE_STOP
+ CLEAN_BOUNDED -> RETRACT -> RETURN -> DOCK_ALIGN -> DOCKED (not charge permission)
+```
+Every turn/reposition is with head raised. Independent latching physical stop disables drive and tool actuator even on processor failure. No restart of an interrupted pass after reboot. MPU6050 measures motion/tilt but not absolute location; line sensor plus unique IDs and wheel encoder feedback needed.
+
+[Robot prototype core](../../03_ESP32_Firmware/Robot/SafetyCore.h) and [host tests](../../03_ESP32_Firmware/Robot/tests/test_safety.cpp) are pure decision logic only, not real motor firmware. Actual GPIO, servo, line, comms, dock and pack integrations remain unimplemented.
