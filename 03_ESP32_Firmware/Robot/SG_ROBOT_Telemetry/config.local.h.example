@@ -1,0 +1,59 @@
+#pragma once
+// Copy this file to config.local.h (gitignored) and fill in local credentials.
+// NEVER commit config.local.h, real Wi-Fi passwords, or device bearer tokens.
+
+// Trusted local Wi-Fi shared with the SolarGuard laptop/gateway.
+#define SG_WIFI_SSID "REPLACE_WITH_LOCAL_WIFI_SSID"
+#define SG_WIFI_PASSWORD "REPLACE_WITH_LOCAL_WIFI_PASSWORD"
+
+// Minimal LAN device gateway endpoint (see SolarGuard-Backend/docs/LAN_GATEWAY.md).
+// Prefer https:// with a pinned CA certificate below.
+#define SG_GATEWAY_URL "https://192.168.1.50:8766/api/v1/ingest"
+
+// Node-bound credential issued via POST /api/v1/devices/enroll (node_id="SG-ROBOT", data_origin="device").
+// Do NOT use SOLARGUARD_DEVICE_TOKEN (simulation-only).
+#define SG_DEVICE_TOKEN "sgd_REPLACE_WITH_ENROLLED_SG_ROBOT_TOKEN"
+
+// Transport security:
+// Set SG_USE_TLS true and paste the PEM CA certificate for production/shared Wi-Fi.
+// Plain HTTP is allowed only on an isolated lab hotspot with SG_ALLOW_INSECURE_HTTP true.
+#define SG_USE_TLS true
+#define SG_ALLOW_INSECURE_HTTP false
+static const char SG_TLS_CA_CERT[] = R"EOF(
+-----BEGIN CERTIFICATE-----
+REPLACE_WITH_LAB_CA_CERTIFICATE_PEM
+-----END CERTIFICATE-----
+)EOF";
+
+// Optional NTP sync (gracefully emits source_time_utc=null / time_quality="unsynced" if offline).
+#define SG_ENABLE_NTP true
+#define SG_NTP_SERVER_1 "pool.ntp.org"
+#define SG_NTP_SERVER_2 "time.nist.gov"
+
+// Confirmed Phase 02 GPIO mapping (do not change without hardware verification).
+#define SG_PIN_MPU_SDA 22
+#define SG_PIN_MPU_SCL 21
+#define SG_PIN_LED_GREEN 25
+#define SG_PIN_BUZZER 26
+#define SG_PIN_HCSR04_TRIG 27
+#define SG_PIN_HCSR04_ECHO 33  // Connected through voltage divider (5V -> 3.3V).
+
+// Output polarity (match your verified bench circuit).
+#define SG_LED_ACTIVE_HIGH true
+#define SG_BUZZER_ACTIVE_HIGH true
+
+// Detection thresholds and calibration offsets (tune on your bench).
+#define SG_OBSTACLE_THRESHOLD_CM 20.0f
+#define SG_TILT_THRESHOLD_DEG 25.0f
+#define SG_MIN_DISTANCE_CM 2.0f
+#define SG_MAX_DISTANCE_CM 400.0f
+#define SG_ROLL_OFFSET_DEG 0.0f
+#define SG_PITCH_OFFSET_DEG 0.0f
+
+// Timing (milliseconds). Telemetry interval stays well under backend 20 s stale limit.
+#define SG_SAMPLE_INTERVAL_MS 500UL
+#define SG_TELEMETRY_INTERVAL_MS 2000UL
+#define SG_HTTP_TIMEOUT_MS 3000UL
+
+// Physical motor control MUST stay disabled until TB6612FNG + safety gates are verified.
+#define SG_MOTOR_CONTROL_ENABLED false

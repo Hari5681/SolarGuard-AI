@@ -1,0 +1,51 @@
+name: Phase 02 Firmware CI
+
+on:
+  pull_request:
+    paths:
+      - '03_ESP32_Firmware/Robot/**'
+      - '.github/workflows/phase02-firmware-ci.yml'
+  push:
+    branches:
+      - main
+      - 'feature/phase02-*'
+
+jobs:
+  host-tests:
+    name: Portable C++11 Host Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile and run SG-ROBOT SafetyCore and telemetry logic tests
+        run: |
+          g++ -std=c++11 -Wall -Wextra -Werror -pedantic \
+            03_ESP32_Firmware/Robot/tests/test_safety.cpp \
+            -o /tmp/test_safety
+          /tmp/test_safety
+          g++ -std=c++11 -Wall -Wextra -Werror -pedantic \
+            03_ESP32_Firmware/Robot/SG_ROBOT_Telemetry/tests/test_telemetry_logic.cpp \
+            -o /tmp/test_telemetry_logic
+          /tmp/test_telemetry_logic
+
+  esp32-compile:
+    name: Compile SG_ROBOT_Telemetry.ino (ESP32)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Arduino CLI
+        uses: arduino/setup-arduino-cli@v2
+      - name: Install ESP32 Arduino core
+        run: |
+          arduino-cli config init --overwrite
+          arduino-cli config add board_manager.additional_urls \
+            https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli core update-index
+          arduino-cli core install esp32:esp32
+      - name: Compile SG_ROBOT_Telemetry sketch (placeholder config, motors disabled)
+        run: |
+          cp 03_ESP32_Firmware/Robot/SG_ROBOT_Telemetry/config.local.h.example \
+            03_ESP32_Firmware/Robot/SG_ROBOT_Telemetry/config.local.h
+          arduino-cli compile \
+            --fqbn esp32:esp32:esp32 \
+            --warnings all \
+            03_ESP32_Firmware/Robot/SG_ROBOT_Telemetry
