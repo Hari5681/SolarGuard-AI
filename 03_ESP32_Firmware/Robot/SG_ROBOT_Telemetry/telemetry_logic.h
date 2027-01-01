@@ -1,12 +1,11 @@
 #pragma once
 // Portable C++11 telemetry evaluation and v0.1 JSON serialization for SG-ROBOT.
 // No Arduino dependencies so this header can be host-tested with g++/clang++.
-#include <math.h>
-#include <stdarg.h>
-#include <stdbool.h>
-#include <stddef.h>
-#include <stdint.h>
-#include <stdio.h>
+#include <cmath>
+#include <cstdarg>
+#include <cstddef>
+#include <cstdint>
+#include <cstdio>
 
 namespace sg_robot_telemetry {
 
@@ -48,7 +47,7 @@ struct Evaluation {
 inline Evaluation evaluateSensors(const SensorReading& r, const Config& cfg) {
   Evaluation ev;
   ev.mpu_present = r.mpu_present;
-  ev.mpu6050_ok = r.mpu6050_ok && isfinite(r.roll_deg) && isfinite(r.pitch_deg) &&
+  ev.mpu6050_ok = r.mpu6050_ok && std::isfinite(r.roll_deg) && std::isfinite(r.pitch_deg) &&
                   r.roll_deg >= -180.0f && r.roll_deg <= 180.0f &&
                   r.pitch_deg >= -180.0f && r.pitch_deg <= 180.0f;
   ev.roll_deg = ev.mpu6050_ok ? r.roll_deg : NAN;
@@ -56,7 +55,7 @@ inline Evaluation evaluateSensors(const SensorReading& r, const Config& cfg) {
 
   ev.hcsr04_timed_out = r.hcsr04_timed_out;
   ev.hcsr04_out_of_range = false;
-  if (r.hcsr04_ok && isfinite(r.distance_cm)) {
+  if (r.hcsr04_ok && std::isfinite(r.distance_cm)) {
     if (r.distance_cm >= cfg.min_distance_cm && r.distance_cm <= cfg.max_distance_cm) {
       ev.hcsr04_ok = true;
       ev.distance_cm = r.distance_cm;
@@ -74,8 +73,8 @@ inline Evaluation evaluateSensors(const SensorReading& r, const Config& cfg) {
   ev.obstacle = ev.hcsr04_ok && (ev.distance_cm <= cfg.obstacle_threshold_cm);
 
   ev.tilt_known = ev.mpu6050_ok;
-  ev.tilt_warning = ev.mpu6050_ok && (fabsf(ev.roll_deg) >= cfg.tilt_threshold_deg ||
-                                       fabsf(ev.pitch_deg) >= cfg.tilt_threshold_deg);
+  ev.tilt_warning = ev.mpu6050_ok && (std::fabs(ev.roll_deg) >= cfg.tilt_threshold_deg ||
+                                       std::fabs(ev.pitch_deg) >= cfg.tilt_threshold_deg);
 
   ev.sensor_fault = !(ev.mpu6050_ok && ev.hcsr04_ok);
   ev.quality = ev.sensor_fault ? "invalid" : "valid";
@@ -104,7 +103,7 @@ inline bool appendFmt(char* out, size_t cap, size_t* pos, const char* fmt, ...) 
 }
 
 inline bool appendNullableFloat(char* out, size_t cap, size_t* pos, bool valid, float value) {
-  if (!valid || !isfinite(value)) {
+  if (!valid || !std::isfinite(value)) {
     return appendFmt(out, cap, pos, "null");
   }
   return appendFmt(out, cap, pos, "%.2f", static_cast<double>(value));

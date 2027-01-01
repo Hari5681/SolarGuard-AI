@@ -88,7 +88,7 @@ bool readRegister(uint8_t addr, uint8_t reg, uint8_t* val) {
   Wire.beginTransmission(addr);
   Wire.write(reg);
   if (Wire.endTransmission(false) != 0) return false;
-  if (Wire.requestFrom(static_cast<int>(addr), 1, static_cast<int>(true)) != 1) return false;
+  if (Wire.requestFrom(static_cast<uint8_t>(addr), static_cast<size_t>(1), true) != 1) return false;
   *val = Wire.read();
   return true;
 }
@@ -146,7 +146,7 @@ void readMpu6050(sg_robot_telemetry::SensorReading* out) {
     g_mpuAddr = 0;
     return;
   }
-  if (Wire.requestFrom(static_cast<int>(g_mpuAddr), 6, static_cast<int>(true)) != 6) {
+  if (Wire.requestFrom(static_cast<uint8_t>(g_mpuAddr), static_cast<size_t>(6), true) != 6) {
     return;
   }
 
