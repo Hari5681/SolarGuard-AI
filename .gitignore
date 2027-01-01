@@ -4,6 +4,7 @@ __pycache__/
 .env
 .env.*
 secrets.h
+03_ESP32_Firmware/Robot/SG_ROBOT_Telemetry/config.local.h
 *.pem
 *.key
 *.exe

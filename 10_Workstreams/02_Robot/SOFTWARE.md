@@ -17,4 +17,6 @@ IDLE -> PREFLIGHT -> NAVIGATE -> VERIFY_TARGET -> CLEAN_BOUNDED
 ```
 Every turn/reposition is with head raised. Independent latching physical stop disables drive and tool actuator even on processor failure. No restart of an interrupted pass after reboot. MPU6050 measures motion/tilt but not absolute location; line sensor plus unique IDs and wheel encoder feedback needed.
 
-[Robot prototype core](../../03_ESP32_Firmware/Robot/SafetyCore.h) and [host tests](../../03_ESP32_Firmware/Robot/tests/test_safety.cpp) are pure decision logic only, not real motor firmware. Actual GPIO, servo, line, comms, dock and pack integrations remain unimplemented.
+[Robot prototype core](../../03_ESP32_Firmware/Robot/SafetyCore.h) and [host tests](../../03_ESP32_Firmware/Robot/tests/test_safety.cpp) are pure decision logic only, not real motor firmware.
+
+Phase 02 sensor telemetry firmware (`SG-ROBOT`, MPU6050 on GPIO22/21, HC-SR04 on GPIO27/33 via voltage divider, Green LED GPIO25, Buzzer GPIO26, **motors disabled**) is staged at [SG_ROBOT_Telemetry](../../03_ESP32_Firmware/Robot/SG_ROBOT_Telemetry/README.md) with host-testable evaluation/serialization in `telemetry_logic.h`. Servo, line, dock, pack, and physical motor integrations remain unimplemented pending TB6612FNG arrival and safety verification.
